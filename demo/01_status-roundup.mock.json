@@ -1,0 +1,9 @@
+{
+  "decisions": [],
+  "action_items": [
+    {"task": "Read the roadmap slides before the next sync", "owner": null, "due": null}
+  ],
+  "score": 2,
+  "score_reason": "Seven people gave status updates that could be read in the team channel. No decision was made and the only follow-up has no owner or date.",
+  "better_format": "chat_message"
+}

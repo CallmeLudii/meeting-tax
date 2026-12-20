@@ -1,0 +1,56 @@
+{
+  "title": "Payment API decision",
+  "currency": "EUR",
+  "minutes": "25",
+  "people": 4,
+  "lines": [
+    {
+      "role": "developer",
+      "people": 1,
+      "rate_per_hour": "75",
+      "cost": "31.25"
+    },
+    {
+      "role": "manager",
+      "people": 1,
+      "rate_per_hour": "95",
+      "cost": "39.58"
+    },
+    {
+      "role": "other",
+      "people": 2,
+      "rate_per_hour": "60",
+      "cost": "50.00"
+    }
+  ],
+  "total": "120.83",
+  "decisions": [
+    {
+      "text": "We migrate to the new API of our current provider and do not switch."
+    },
+    {
+      "text": "Go live on the 15th at 8:00 with a rollback plan."
+    }
+  ],
+  "action_items": [
+    {
+      "task": "Write the rollback plan by Friday.",
+      "owner": "Jamie",
+      "due": "Friday"
+    },
+    {
+      "task": "Inform the support team on Monday.",
+      "owner": "Avery",
+      "due": "Monday"
+    }
+  ],
+  "decisions_per_hour": "4.80",
+  "cost_per_action_item": "60.42",
+  "score": 8,
+  "score_reason": "Real-time discussion was needed to reach clear decisions and resolve a conflict.",
+  "better_format": "meeting_needed",
+  "stamp": "WORTH THE TIME",
+  "stamp_kind": "good",
+  "prompt_version": "v2",
+  "disclaimer": "Cost is an estimate from the hourly rates you entered. The score is an AI opinion about the meeting, not a judgement of people."
+}

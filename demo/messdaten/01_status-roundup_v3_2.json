@@ -1,0 +1,44 @@
+{
+  "title": "Weekly sync (status round)",
+  "currency": "EUR",
+  "minutes": "60",
+  "people": 7,
+  "lines": [
+    {
+      "role": "developer",
+      "people": 3,
+      "rate_per_hour": "75",
+      "cost": "225.00"
+    },
+    {
+      "role": "manager",
+      "people": 2,
+      "rate_per_hour": "95",
+      "cost": "190.00"
+    },
+    {
+      "role": "designer",
+      "people": 1,
+      "rate_per_hour": "70",
+      "cost": "70.00"
+    },
+    {
+      "role": "other",
+      "people": 1,
+      "rate_per_hour": "60",
+      "cost": "60.00"
+    }
+  ],
+  "total": "545.00",
+  "decisions": [],
+  "action_items": [],
+  "decisions_per_hour": "0.00",
+  "cost_per_action_item": null,
+  "score": 1,
+  "score_reason": "The meeting consisted mainly of updates and general discussions without clear decisions or action items.",
+  "better_format": "chat_message",
+  "stamp": "COULD HAVE BEEN AN EMAIL",
+  "stamp_kind": "bad",
+  "prompt_version": "v3",
+  "disclaimer": "Cost is an estimate from the hourly rates you entered. The score is an AI opinion about the meeting, not a judgement of people."
+}

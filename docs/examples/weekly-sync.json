@@ -1,0 +1,50 @@
+{
+  "title": "Weekly sync (status round)",
+  "currency": "EUR",
+  "minutes": "60",
+  "people": 7,
+  "lines": [
+    {
+      "role": "developer",
+      "people": 3,
+      "rate_per_hour": "75",
+      "cost": "225.00"
+    },
+    {
+      "role": "manager",
+      "people": 2,
+      "rate_per_hour": "95",
+      "cost": "190.00"
+    },
+    {
+      "role": "designer",
+      "people": 1,
+      "rate_per_hour": "70",
+      "cost": "70.00"
+    },
+    {
+      "role": "other",
+      "people": 1,
+      "rate_per_hour": "60",
+      "cost": "60.00"
+    }
+  ],
+  "total": "545.00",
+  "decisions": [],
+  "action_items": [
+    {
+      "task": "Read the roadmap slides before the next sync",
+      "owner": null,
+      "due": null
+    }
+  ],
+  "decisions_per_hour": "0.00",
+  "cost_per_action_item": "545.00",
+  "score": 2,
+  "score_reason": "Seven people gave status updates that could be read in the team channel. No decision was made and the only follow-up has no owner or date.",
+  "better_format": "chat_message",
+  "stamp": "COULD HAVE BEEN AN EMAIL",
+  "stamp_kind": "bad",
+  "prompt_version": "v2",
+  "disclaimer": "Cost is an estimate from the hourly rates you entered. The decisions, action items and score are sample analysis supplied with the mock input."
+}

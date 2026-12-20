@@ -1,0 +1,16 @@
+{
+  "decisions": [
+    {"text": "Migrate to the new API of the current payment provider and do not switch providers"},
+    {"text": "Go live on the 15th at 8:00 with a rollback plan"},
+    {"text": "Review the provider fees in December using numbers from the new API"}
+  ],
+  "action_items": [
+    {"task": "Start the migration", "owner": "Jamie", "due": "tomorrow"},
+    {"task": "Order the test account", "owner": "Quinn", "due": "today"},
+    {"task": "Write the rollback plan", "owner": "Jamie", "due": "Friday"},
+    {"task": "Inform the support team", "owner": "Avery", "due": "Monday"}
+  ],
+  "score": 9,
+  "score_reason": "Two trade-offs had to be resolved live (provider and go-live date) and the call ended with clear decisions, owners and dates.",
+  "better_format": "meeting_needed"
+}

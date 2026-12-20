@@ -1,0 +1,64 @@
+{
+  "title": "Invoice export planning",
+  "currency": "EUR",
+  "minutes": "45",
+  "people": 5,
+  "lines": [
+    {
+      "role": "developer",
+      "people": 1,
+      "rate_per_hour": "75",
+      "cost": "56.25"
+    },
+    {
+      "role": "manager",
+      "people": 2,
+      "rate_per_hour": "95",
+      "cost": "142.50"
+    },
+    {
+      "role": "designer",
+      "people": 1,
+      "rate_per_hour": "70",
+      "cost": "52.50"
+    },
+    {
+      "role": "other",
+      "people": 1,
+      "rate_per_hour": "60",
+      "cost": "45.00"
+    }
+  ],
+  "total": "296.25",
+  "decisions": [
+    {
+      "text": "Decided to ship CSV only in the first release and PDF as a follow-up. Drew will own the migration, with Kim requesting the necessary database user. Morgan will prepare screenshots for the help article after the final layout is set."
+    }
+  ],
+  "action_items": [
+    {
+      "task": "Prepare CSV export for the first release.",
+      "owner": "Drew",
+      "due": null
+    },
+    {
+      "task": "Request new database user from operations.",
+      "owner": "Kim",
+      "due": null
+    },
+    {
+      "task": "Prepare screenshots for the help article.",
+      "owner": "Morgan",
+      "due": null
+    }
+  ],
+  "decisions_per_hour": "1.33",
+  "cost_per_action_item": "98.75",
+  "score": 5,
+  "score_reason": "The meeting was productive and decisions were made, but it could have been more concise with clearer action items and deadlines.",
+  "better_format": "short_doc",
+  "stamp": "MIXED",
+  "stamp_kind": "mid",
+  "prompt_version": "v1",
+  "disclaimer": "Cost is an estimate from the hourly rates you entered. The score is an AI opinion about the meeting, not a judgement of people."
+}

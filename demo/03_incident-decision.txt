@@ -1,0 +1,15 @@
+Riley: We have a conflict and need a decision in this call. The payment provider changes its API on the 15th. Option A is to migrate now, option B is to switch providers.
+Jamie: Migration is about three days of work for me. Switching is at least three weeks, and we would need a new contract.
+Quinn: And the new provider is 0.4 percentage points cheaper. On our volume that is not worth three weeks.
+Riley: Finance, any objection to staying?
+Avery: No objection to staying, but I want the fees reviewed at the end of the year, with the numbers from the new API.
+Riley: Fair. So the decision: we migrate to the new API of our current provider and we do not switch.
+Jamie: Then I start tomorrow and need a test account.
+Quinn: I will order the test account today.
+Riley: Good. Second point, the rollout. Do we go live on the 14th or the 15th?
+Jamie: The 14th is risky because the old API is still the only one that is stable then. I prefer the 15th in the morning.
+Avery: Support is fully staffed on the 15th, that is better for us too.
+Riley: Decision: go live on the 15th at 8:00 with a rollback plan.
+Jamie: I will write the rollback plan by Friday.
+Avery: I will inform the support team on Monday.
+Riley: Great. Fee review is in the calendar for December. That is all, thank you.

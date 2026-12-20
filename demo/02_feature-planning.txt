@@ -1,0 +1,18 @@
+Alex: Thanks for making time. We need to settle two things today: the scope of the invoice export and who owns the migration.
+Kim: On the export, the question is whether we ship CSV only or also PDF in the first release.
+Drew: PDF would take about two weeks more, CSV is basically done.
+Alex: What do customers actually ask for?
+Lee: From the support tickets, CSV is what nearly everyone mentions. PDF came up twice.
+Kim: Then I suggest CSV only in the first release and PDF as a follow-up.
+Alex: Agreed. We ship CSV only. PDF goes to the backlog.
+Drew: Fine for me.
+Alex: Second topic, the migration. Who takes it?
+Drew: I can, but I am blocked until the new database user exists.
+Kim: I will ask operations for that today.
+Alex: Okay. Drew owns the migration, Kim requests the database user.
+Lee: One more thing, the help article. Do we write it before or after release?
+Kim: After, once the screens are final.
+Morgan: I can draft the screenshots next week, but I need the final layout first.
+Alex: Okay, so help article after release, Morgan prepares screenshots once the layout is final. We have no date for that yet.
+Lee: I can also check the old tickets for more export wishes, but I do not think it changes anything.
+Alex: Skip that for now. Anything else? No? Then we are done, thanks.

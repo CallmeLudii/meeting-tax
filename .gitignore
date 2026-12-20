@@ -1,0 +1,20 @@
+# Local tool and run folders
+.impeccable/
+out/
+__pycache__/
+*.pyc
+
+# Raw AI image drafts (the finished images in assets/fertig are kept)
+assets/roh/
+
+# Internal working notes: not part of the public project
+00_PLAN.md
+01_DESIGNBLATT.md
+02_BILD_PROMPTS.md
+03_DEMO_EFFEKTE.md
+PRODUCT.md
+DESIGN.md
+
+# Editor and OS
+.DS_Store
+Thumbs.db

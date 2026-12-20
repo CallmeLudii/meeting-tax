@@ -1,0 +1,15 @@
+Lena: Thanks for joining on short notice. Release 4.2 broke the invoice totals for customers with more than one tax rate.
+Omar: How many customers are affected so far?
+Lena: Support counted 14 tickets since this morning, and it is getting more.
+Tim: Can we patch forward, or do we roll back?
+Lena: A patch needs a day of testing. A rollback takes about an hour but we lose the two new reports.
+Omar: Customers pay invoices at the end of the week. I do not want wrong totals going out.
+Tim: Then I say we roll back now and patch properly.
+Lena: Agreed. Roll back 4.2 today, and we ship the patch as 4.2.1 on Thursday.
+Omar: Fine for me. The two new reports can wait a few days.
+Lena: I will fix the tax rate bug by Wednesday evening.
+Omar: I will write to the affected customers today so they know the totals will be corrected.
+Tim: And I will write the postmortem by Friday. Lena, can you send me the timeline?
+Lena: Yes, I will send it tomorrow.
+Omar: Good. Anything else?
+Tim: No. Let's get the rollback going.

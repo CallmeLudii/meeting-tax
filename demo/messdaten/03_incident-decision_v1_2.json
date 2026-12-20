@@ -1,0 +1,61 @@
+{
+  "title": "Payment API decision",
+  "currency": "EUR",
+  "minutes": "25",
+  "people": 4,
+  "lines": [
+    {
+      "role": "developer",
+      "people": 1,
+      "rate_per_hour": "75",
+      "cost": "31.25"
+    },
+    {
+      "role": "manager",
+      "people": 1,
+      "rate_per_hour": "95",
+      "cost": "39.58"
+    },
+    {
+      "role": "other",
+      "people": 2,
+      "rate_per_hour": "60",
+      "cost": "50.00"
+    }
+  ],
+  "total": "120.83",
+  "decisions": [
+    {
+      "text": "We migrate to the new API of our current provider and do not switch."
+    },
+    {
+      "text": "Go live on the 15th at 8:00 with a rollback plan."
+    }
+  ],
+  "action_items": [
+    {
+      "task": "Write the rollback plan by Friday.",
+      "owner": "Jamie",
+      "due": "Friday"
+    },
+    {
+      "task": "Inform the support team about the change on Monday.",
+      "owner": "Avery",
+      "due": "Monday"
+    },
+    {
+      "task": "Order the test account today.",
+      "owner": "Quinn",
+      "due": null
+    }
+  ],
+  "decisions_per_hour": "4.80",
+  "cost_per_action_item": "40.28",
+  "score": 5,
+  "score_reason": "The meeting was efficient in making decisions, but the task distribution could have been more structured.",
+  "better_format": "short_doc",
+  "stamp": "MIXED",
+  "stamp_kind": "mid",
+  "prompt_version": "v1",
+  "disclaimer": "Cost is an estimate from the hourly rates you entered. The score is an AI opinion about the meeting, not a judgement of people."
+}

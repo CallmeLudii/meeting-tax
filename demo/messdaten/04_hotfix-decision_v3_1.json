@@ -1,0 +1,57 @@
+{
+  "title": "Hotfix decision",
+  "currency": "EUR",
+  "minutes": "30",
+  "people": 3,
+  "lines": [
+    {
+      "role": "developer",
+      "people": 2,
+      "rate_per_hour": "75",
+      "cost": "75.00"
+    },
+    {
+      "role": "manager",
+      "people": 1,
+      "rate_per_hour": "95",
+      "cost": "47.50"
+    }
+  ],
+  "total": "122.50",
+  "decisions": [
+    {
+      "text": "Roll back 4.2 today and ship the patch as 4.2.1 on Thursday"
+    }
+  ],
+  "action_items": [
+    {
+      "task": "Fix the tax rate bug by Wednesday evening",
+      "owner": "Lena",
+      "due": null
+    },
+    {
+      "task": "Write to the affected customers today",
+      "owner": "Omar",
+      "due": null
+    },
+    {
+      "task": "Write the postmortem by Friday",
+      "owner": "Tim",
+      "due": null
+    },
+    {
+      "task": "Send the timeline to Tim",
+      "owner": "Lena",
+      "due": "tomorrow"
+    }
+  ],
+  "decisions_per_hour": "2.00",
+  "cost_per_action_item": "30.63",
+  "score": 1,
+  "score_reason": "The meeting consisted of status updates and a few decisions; a written message would have conveyed the same information.",
+  "better_format": "email",
+  "stamp": "COULD HAVE BEEN AN EMAIL",
+  "stamp_kind": "bad",
+  "prompt_version": "v3",
+  "disclaimer": "Cost is an estimate from the hourly rates you entered. The score is an AI opinion about the meeting, not a judgement of people."
+}

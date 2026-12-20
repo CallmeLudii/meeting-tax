@@ -1,0 +1,57 @@
+{
+  "title": "Hotfix decision",
+  "currency": "EUR",
+  "minutes": "30",
+  "people": 3,
+  "lines": [
+    {
+      "role": "developer",
+      "people": 2,
+      "rate_per_hour": "75",
+      "cost": "75.00"
+    },
+    {
+      "role": "manager",
+      "people": 1,
+      "rate_per_hour": "95",
+      "cost": "47.50"
+    }
+  ],
+  "total": "122.50",
+  "decisions": [
+    {
+      "text": "Roll back release 4.2 and ship 4.2.1 with the patch on Thursday."
+    }
+  ],
+  "action_items": [
+    {
+      "task": "Fix the tax rate bug",
+      "owner": "Lena",
+      "due": "Wednesday evening"
+    },
+    {
+      "task": "Write to the affected customers",
+      "owner": "Omar",
+      "due": "today"
+    },
+    {
+      "task": "Write the postmortem",
+      "owner": "Tim",
+      "due": "by Friday"
+    },
+    {
+      "task": "Send the timeline",
+      "owner": "Lena",
+      "due": "tomorrow"
+    }
+  ],
+  "decisions_per_hour": "2.00",
+  "cost_per_action_item": "30.63",
+  "score": 8,
+  "score_reason": "Clear decisions were made, and the discussion was necessary to resolve the conflict between patching and rolling back.",
+  "better_format": "meeting_needed",
+  "stamp": "WORTH THE TIME",
+  "stamp_kind": "good",
+  "prompt_version": "v2",
+  "disclaimer": "Cost is an estimate from the hourly rates you entered. The score is an AI opinion about the meeting, not a judgement of people."
+}

@@ -1,0 +1,62 @@
+{
+  "title": "Invoice export planning",
+  "currency": "EUR",
+  "minutes": "45",
+  "people": 5,
+  "lines": [
+    {
+      "role": "developer",
+      "people": 1,
+      "rate_per_hour": "75",
+      "cost": "56.25"
+    },
+    {
+      "role": "manager",
+      "people": 2,
+      "rate_per_hour": "95",
+      "cost": "142.50"
+    },
+    {
+      "role": "designer",
+      "people": 1,
+      "rate_per_hour": "70",
+      "cost": "52.50"
+    },
+    {
+      "role": "other",
+      "people": 1,
+      "rate_per_hour": "60",
+      "cost": "45.00"
+    }
+  ],
+  "total": "296.25",
+  "decisions": [
+    {
+      "text": "CSV only in the first release, PDF as a follow-up"
+    },
+    {
+      "text": "Drew owns the migration, Kim requests the database user"
+    }
+  ],
+  "action_items": [
+    {
+      "task": "Prepare screenshots for the help article",
+      "owner": "Morgan",
+      "due": null
+    },
+    {
+      "task": "Ask operations for the database user",
+      "owner": "Kim",
+      "due": null
+    }
+  ],
+  "decisions_per_hour": "2.67",
+  "cost_per_action_item": "148.13",
+  "score": 4,
+  "score_reason": "Decisions were made, but some discussion was unnecessary.",
+  "better_format": "chat_message",
+  "stamp": "MIXED",
+  "stamp_kind": "mid",
+  "prompt_version": "v2",
+  "disclaimer": "Cost is an estimate from the hourly rates you entered. The score is an AI opinion about the meeting, not a judgement of people."
+}

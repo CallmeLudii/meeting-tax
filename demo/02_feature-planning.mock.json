@@ -1,0 +1,14 @@
+{
+  "decisions": [
+    {"text": "Ship CSV export only in the first release; PDF goes to the backlog"},
+    {"text": "Write the help article after the release"}
+  ],
+  "action_items": [
+    {"task": "Do the database migration", "owner": "Drew", "due": null},
+    {"task": "Request the new database user from operations", "owner": "Kim", "due": "today"},
+    {"task": "Prepare screenshots once the layout is final", "owner": "Morgan", "due": null}
+  ],
+  "score": 5,
+  "score_reason": "The scope decision needed a short live exchange, but the migration owner and the help article could have been settled in writing. Two of three tasks have no date.",
+  "better_format": "short_doc"
+}

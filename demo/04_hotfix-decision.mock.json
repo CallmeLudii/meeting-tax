@@ -1,0 +1,15 @@
+{
+  "decisions": [
+    {"text": "Roll back release 4.2 today"},
+    {"text": "Ship the patch as 4.2.1 on Thursday"}
+  ],
+  "action_items": [
+    {"task": "Fix the tax rate bug", "owner": "Lena", "due": "Wednesday evening"},
+    {"task": "Write to the affected customers", "owner": "Omar", "due": "today"},
+    {"task": "Write the postmortem", "owner": "Tim", "due": "Friday"},
+    {"task": "Send the timeline to Tim", "owner": "Lena", "due": "tomorrow"}
+  ],
+  "score": 9,
+  "score_reason": "Rollback or patch had to be settled live under time pressure and the call ended with decisions, owners and dates.",
+  "better_format": "meeting_needed"
+}

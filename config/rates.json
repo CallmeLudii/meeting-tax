@@ -1,0 +1,10 @@
+{
+  "currency": "EUR",
+  "note": "EXAMPLE hourly rates, fully loaded cost per hour. Replace with your own numbers. Rates are per role, never per person.",
+  "roles": {
+    "developer": 75,
+    "manager": 95,
+    "designer": 70,
+    "other": 60
+  }
+}

@@ -1,0 +1,23 @@
+Pat: Okay, let's get started, I think everyone is here. Thanks for joining the weekly sync.
+Robin: Quick question first, is this the one where we also go through the roadmap?
+Pat: Yes, but let's start with a round of updates. Jordan, you first?
+Jordan: Sure. Last week I worked on the export page. It is mostly done, there are some edge cases left. This week I will continue with that.
+Pat: Great. Taylor?
+Taylor: Same as in the channel really. I am still on the login bug. It is a bit tricky, so I do not know when it will be done.
+Pat: Okay. Casey?
+Casey: I had two customer calls. They liked the new dashboard. One asked about dark mode, but that is nothing new.
+Robin: Dark mode again. We should probably think about that at some point.
+Pat: Yes, at some point. Morgan, what about design?
+Morgan: I finished the icon set. I put it in the shared folder, you can have a look when you have time.
+Pat: Thanks. Sam, anything from your side?
+Sam: Nothing special. I am attending the training next week, so I will be out on Wednesday and Thursday.
+Robin: Is the training the one about the new tool?
+Sam: Yes, exactly, the one about the reporting tool.
+Pat: Nice. Does anyone have questions on the roadmap slides I sent yesterday?
+Jordan: I have not had a chance to read them yet.
+Taylor: Me neither, to be honest.
+Pat: No problem, then please look at them when you can and we will talk about it next time.
+Robin: Sounds good. Maybe we could also have a look at the budget some day.
+Pat: Right, the budget. Let's keep that in mind.
+Casey: Should we move this meeting to another day? Mondays are always full for me.
+Pat: Hm, I will think about it. Okay, if there is nothing else, thanks everyone, see you next week.
