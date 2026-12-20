@@ -6,7 +6,7 @@
 
 **[Try the live calculator](https://callmeludii.github.io/meeting-tax/web/)** · [Open a real sample receipt](https://callmeludii.github.io/meeting-tax/docs/examples/weekly-sync.html) · [Deutschsprachige Fallstudie](docs/FALLSTUDIE.md) · [Import into n8n](n8n/README.md)
 
-![Python standard library](https://img.shields.io/badge/Python-standard_library-213dc2?logo=python&logoColor=white) ![Ollama available](https://img.shields.io/badge/Ollama-local_analysis-1b1b1b) ![n8n workflow](https://img.shields.io/badge/n8n-importable_workflow-d7263d?logo=n8n&logoColor=white) ![License MIT](https://img.shields.io/badge/license-MIT-1b1b1b)
+![Python standard library](https://img.shields.io/badge/Python-standard_library-213dc2?logo=python&logoColor=white) ![Ollama available](https://img.shields.io/badge/Ollama-local_analysis-1b1b1b) ![n8n workflow](https://img.shields.io/badge/n8n-importable_workflow-d7263d?logo=n8n&logoColor=white)
 
 ## Try it in 60 seconds
 
@@ -78,7 +78,7 @@ The browser calculator has no transcript field and performs its calculations in 
 
 MeetingTax hilft dabei, Aufwand und Ergebnis von Meetings nebeneinander zu sehen. Für Projektleitung und Management zeigt die Fallstudie, wann ein schriftliches Update eine sinnvolle Variante sein könnte und wann ein kürzerer Entscheidungs-Call wertvoll ist. [Fallstudie mit Rechenweg, Szenarien und Fragen für einen Pilotversuch](docs/FALLSTUDIE.md)
 
-## Project files and license
+## Project files and usage
 
 | Path | Contents |
 |---|---|
@@ -88,4 +88,4 @@ MeetingTax hilft dabei, Aufwand und Ergebnis von Meetings nebeneinander zu sehen
 | [`demo/`](demo/) | Five synthetic transcripts, reference answers and recorded model runs |
 | [`n8n/`](n8n/) and [`tests/`](tests/) | Workflow export, generator, node harness and automated checks |
 
-Created by **Erik Rusert-Beck**. [MIT license](LICENSE). Jost is distributed under the [SIL Open Font License](docs/OFL-Jost.txt). The existing logo and new launch images are AI-generated. [Image provenance and prompts](docs/BILDER.md)
+Created by **Erik Rusert-Beck**. This showcase is published for evaluation. No open-source license is offered for the current version. Jost is distributed under the [SIL Open Font License](docs/OFL-Jost.txt). The existing logo and new launch images are AI-generated. [Image provenance and prompts](docs/BILDER.md)
