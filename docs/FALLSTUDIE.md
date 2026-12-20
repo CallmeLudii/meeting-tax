@@ -18,6 +18,8 @@ Im erfundenen Szenario berichten sieben Personen eine Stunde lang über den aktu
 
 Die halbe Stunde setzt rechnerisch **3,5 Personenstunden** frei. Bei 40 vergleichbaren Terminen wären das **140 Personenstunden** mit einem angesetzten Gegenwert von **10.900 €**. Das ist eine Variante auf Basis konstanter Teilnehmerzahlen und Beispiel-Stundensätze. Ob sich die Zeit produktiv verlagern lässt, zeigt erst die Praxis.
 
+<a href="https://callmeludii.github.io/meeting-tax/docs/examples/weekly-sync.html"><img src="assets/receipt-live.jpg" width="650" alt="Beispielbeleg: 545 Euro für sieben Personen, keine Entscheidung, eine Folgeaufgabe und eine separat ausgewiesene Musterbewertung."></a>
+
 ## Was ein Vergleich der drei Beispiele zeigt
 
 | Termin | Beleg | Frage für das Team |

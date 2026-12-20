@@ -6,6 +6,7 @@
 | [Linkvorschau](assets/social-preview.jpg) | Neues 1280 × 640 Pixel großes Motiv für GitHub und Open Graph, erstellt mit OpenAI ImageGen |
 | [Screenshot](assets/web-demo.webp) und [Animation](assets/interactive-demo.webp) | Vorhandene Aufnahmen der MeetingTax-Anwendung, für GitHub in WebP konvertiert |
 | [Logo](../web/logo.png) | Vorhandenes Stempel-Logo aus dem Projekt |
+| [Beleg-Screenshot](assets/receipt-live.jpg) | Aufnahme des veröffentlichten Beispielbelegs aus dem Python-CLI |
 
 Die beiden neuen Motive verwenden den vorhandenen Papierbon, den gezackten Euro-Stempel und die Rot-Blau-Kontraste von MeetingTax. Die Aufnahmen zeigen die echte Anwendung mit synthetischen Beispielen.
 
