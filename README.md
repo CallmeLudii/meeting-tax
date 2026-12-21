@@ -8,6 +8,8 @@
 
 ![Python standard library](https://img.shields.io/badge/Python-standard_library-213dc2?logo=python&logoColor=white) ![Ollama available](https://img.shields.io/badge/Ollama-local_analysis-1b1b1b) ![n8n workflow](https://img.shields.io/badge/n8n-importable_workflow-d7263d?logo=n8n&logoColor=white)
 
+[![Tests](https://github.com/CallmeLudii/meeting-tax/actions/workflows/tests.yml/badge.svg)](https://github.com/CallmeLudii/meeting-tax/actions/workflows/tests.yml)
+
 ## Try it in 60 seconds
 
 1. Open the calculator. **Weekly sync** starts at **€545.00** for seven people and one hour.
